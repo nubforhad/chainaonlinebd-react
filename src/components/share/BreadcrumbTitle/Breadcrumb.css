@@ -1,0 +1,31 @@
+.breadcrumbs > * {
+  display: inline-block !important;
+  margin-right: 10px;
+  font-size: 20px;
+}
+.breadcrumbs .crumb::after {
+  content: ">";
+  margin-left: 7px;
+  color: #0b0b0b !important;
+}
+.breadcrumbs .crumb:last-child::after {
+  display: none;
+}
+.breadcrumbs .crumb:last-child {
+  color: #049dd9;
+}
+.breadcrumbs .crumb {
+  text-transform: capitalize;
+}
+/* Specific item hover effect */
+.breadcrumbs .crumb:hover {
+  color: #ed0fc8; /* Ba apnar pochondo moto color */
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+/* Last child jodi ager thekei blue thake, tobe seta hover charao thakbe */
+.breadcrumbs .crumb:last-child {
+  color: #049dd9;
+  cursor: default;
+}
